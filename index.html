@@ -1794,7 +1794,7 @@
                   </div>
 
                   <div>
-                    <strong style="font-size:1.2rem; color:var(--primary-green-dark); display:block;">987 654 321</strong>
+                    <strong style="font-size:1.2rem; color:var(--primary-green-dark); display:block;">918 801 486</strong>
                     <span style="font-size:0.85rem; color:var(--panda-gray-medium);">Titular: Panda Limón Regalos S.A.C.</span>
                   </div>
 
@@ -2084,7 +2084,7 @@
         <div>
           <h4 class="footer-title">Contacto Rápido</h4>
           <ul class="footer-links">
-            <li>📲 WhatsApp: +51 987 654 321</li>
+            <li><a href="https://wa.me/51918801486" target="_blank">📲 WhatsApp: +51 918801486</a></li>
             <li>✉️ hola@pandalimon.com</li>
             <li>📍 Av. Javier Prado Este 2040, San Borja</li>
             <li>⏰ Atendemos: Lun a Dom 8am - 9pm</li>
@@ -2623,7 +2623,7 @@
       const itemsText = state.cart.map(i => `• ${i.qty}x ${i.title} (S/ ${i.price})`).join('%0A');
       const waMsg = `*NUEVO PEDIDO EN PANDA LIMÓN* 🍋🐼%0A%0A*Pedido:* #${orderId}%0A*Comprador:* ${buyerName} (${buyerPhone})%0A*Destinatario:* ${recipientName}%0A*Dirección:* ${address}%0A*Fecha de Entrega:* ${date}%0A%0A*Productos:*%0A${itemsText}%0A%0A*Total A Pagado:* S/ ${total.toFixed(2)} (${state.paymentMethod.toUpperCase()})`;
       
-      document.getElementById('whatsapp-send-link').href = `https://wa.me/51987654321?text=${waMsg}`;
+      document.getElementById('whatsapp-send-link').href = `https://wa.me/51918801486?text=${waMsg}`;
 
       // Abrir modal de éxito y limpiar carrito
       document.getElementById('success-modal').classList.add('open');
