@@ -1,0 +1,2698 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panda Limón 🍋🐼 | Regalos, Flores y Globos con Amor</title>
+  <meta name="description" content="Tienda virtual de regalos, arreglos florales, globos y detalles en Panda Limón. Compra y reserva fácil en minutos. Envíos el mismo día.">
+  
+  <!-- Google Fonts: Outfit & Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <style>
+    /* ==========================================================================
+       1. SISTEMA DE DISEÑO Y VARIABLES (PANDA LIMÓN)
+       ========================================================================== */
+    :root {
+      --primary-green: #70C028;
+      --primary-green-dark: #589B1D;
+      --primary-green-light: #F4FCE8;
+      --primary-green-glow: rgba(112, 192, 40, 0.25);
+      
+      --accent-yellow: #FACC15;
+      --accent-yellow-light: #FEF08A;
+      --accent-yellow-soft: #FFFBEB;
+      
+      --panda-black: #0F172A;
+      --panda-charcoal: #1E293B;
+      --panda-gray-dark: #475569;
+      --panda-gray-medium: #64748B;
+      --panda-gray-light: #94A3B8;
+      --panda-bg-subtle: #F8FAFC;
+      --panda-white: #FFFFFF;
+      
+      --border-color: #E2E8F0;
+      --border-radius-sm: 8px;
+      --border-radius-md: 14px;
+      --border-radius-lg: 20px;
+      --border-radius-pill: 9999px;
+      
+      --shadow-sm: 0 2px 4px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
+      --shadow-lg: 0 20px 35px -10px rgba(112, 192, 40, 0.18), 0 10px 15px -5px rgba(15, 23, 42, 0.06);
+      --shadow-hover: 0 15px 30px rgba(112, 192, 40, 0.25);
+      
+      --font-body: 'Poppins', system-ui, -apple-system, sans-serif;
+      --font-heading: 'Outfit', system-ui, -apple-system, sans-serif;
+      --transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--panda-bg-subtle);
+      color: var(--panda-charcoal);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: var(--font-heading);
+      color: var(--panda-black);
+      font-weight: 700;
+      line-height: 1.25;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: var(--font-body);
+      cursor: pointer;
+      border: none;
+      background: none;
+      transition: var(--transition);
+    }
+
+    input, select, textarea {
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+    }
+
+    /* Utilitarios */
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.3rem 0.8rem;
+      border-radius: var(--border-radius-pill);
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .badge-lemon {
+      background-color: var(--primary-green-light);
+      color: var(--primary-green-dark);
+      border: 1px solid rgba(112, 192, 40, 0.3);
+    }
+
+    .badge-yellow {
+      background-color: var(--accent-yellow-light);
+      color: #854D0E;
+    }
+
+    .badge-danger {
+      background-color: #FEE2E2;
+      color: #991B1B;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1.6rem;
+      border-radius: var(--border-radius-pill);
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: var(--transition);
+    }
+
+    .btn-primary {
+      background-color: var(--primary-green);
+      color: var(--panda-white);
+      box-shadow: 0 4px 14px var(--primary-green-glow);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--primary-green-dark);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .btn-secondary {
+      background-color: var(--accent-yellow);
+      color: var(--panda-black);
+    }
+
+    .btn-secondary:hover {
+      background-color: #EAB308;
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      border: 2px solid var(--primary-green);
+      color: var(--primary-green-dark);
+      background: transparent;
+    }
+
+    .btn-outline:hover {
+      background-color: var(--primary-green-light);
+    }
+
+    .btn-sm {
+      padding: 0.45rem 1rem;
+      font-size: 0.85rem;
+    }
+
+    .btn-block {
+      width: 100%;
+    }
+
+    /* ==========================================================================
+       2. BARRA DE ANUNCIOS Y HEADER
+       ========================================================================== */
+    .top-bar {
+      background-color: var(--panda-black);
+      color: var(--panda-white);
+      font-size: 0.85rem;
+      padding: 0.5rem 0;
+      text-align: center;
+      font-weight: 500;
+    }
+
+    .top-bar span {
+      color: var(--accent-yellow);
+      font-weight: 700;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-color);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+      gap: 1.5rem;
+    }
+
+    /* Logo Panda Limón */
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-family: var(--font-heading);
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: var(--panda-black);
+    }
+
+    .brand-logo-icon {
+      width: 44px;
+      height: 44px;
+      background: linear-gradient(135deg, var(--primary-green), #9EF01A);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 10px rgba(112, 192, 40, 0.4);
+      position: relative;
+    }
+
+    .brand-logo span.lemon {
+      color: var(--primary-green);
+    }
+
+    /* Navigation Menu */
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 1.75rem;
+      list-style: none;
+    }
+
+    .nav-link {
+      font-weight: 500;
+      font-size: 0.95rem;
+      color: var(--panda-gray-dark);
+      position: relative;
+      padding: 0.4rem 0;
+    }
+
+    .nav-link:hover, .nav-link.active {
+      color: var(--primary-green-dark);
+    }
+
+    .nav-link.active::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background-color: var(--primary-green);
+      border-radius: var(--border-radius-pill);
+    }
+
+    /* Search & Actions */
+    .header-search {
+      position: relative;
+      flex: 1;
+      max-width: 320px;
+    }
+
+    .header-search input {
+      width: 100%;
+      padding: 0.6rem 1rem 0.6rem 2.6rem;
+      border-radius: var(--border-radius-pill);
+      border: 1px solid var(--border-color);
+      background-color: var(--panda-bg-subtle);
+      transition: var(--transition);
+    }
+
+    .header-search input:focus {
+      outline: none;
+      border-color: var(--primary-green);
+      background-color: var(--panda-white);
+      box-shadow: 0 0 0 3px rgba(112, 192, 40, 0.15);
+    }
+
+    .header-search svg {
+      position: absolute;
+      left: 1rem;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--panda-gray-medium);
+      pointer-events: none;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .cart-btn {
+      position: relative;
+      background-color: var(--primary-green-light);
+      color: var(--primary-green-dark);
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition);
+    }
+
+    .cart-btn:hover {
+      background-color: var(--primary-green);
+      color: var(--panda-white);
+    }
+
+    .cart-badge {
+      position: absolute;
+      top: -4px;
+      right: -4px;
+      background-color: var(--panda-black);
+      color: var(--accent-yellow);
+      font-size: 0.75rem;
+      font-weight: 700;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid var(--panda-white);
+    }
+
+    .user-btn {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.5rem 1rem;
+      border-radius: var(--border-radius-pill);
+      border: 1px solid var(--border-color);
+      font-weight: 600;
+      font-size: 0.88rem;
+    }
+
+    .user-btn:hover {
+      background-color: var(--panda-bg-subtle);
+    }
+
+    /* ==========================================================================
+       3. HERO BANNER
+       ========================================================================== */
+    .hero-section {
+      background: linear-gradient(135deg, #F7FEE7 0%, #FEF08A 100%);
+      padding: 4rem 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 3rem;
+    }
+
+    .hero-content h1 {
+      font-size: 3.2rem;
+      margin-bottom: 1.2rem;
+      color: var(--panda-black);
+      line-height: 1.15;
+    }
+
+    .hero-content h1 span.highlight {
+      color: var(--primary-green-dark);
+      background: linear-gradient(120deg, rgba(112,192,40,0.2) 0%, rgba(250,204,21,0.3) 100%);
+      padding: 0 0.4rem;
+      border-radius: 6px;
+    }
+
+    .hero-content p {
+      font-size: 1.15rem;
+      color: var(--panda-gray-dark);
+      margin-bottom: 2rem;
+      max-width: 520px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .hero-features {
+      display: flex;
+      gap: 1.5rem;
+      margin-top: 2.5rem;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(15, 23, 42, 0.08);
+    }
+
+    .hero-feature-item {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--panda-black);
+    }
+
+    .hero-feature-item svg {
+      color: var(--primary-green-dark);
+    }
+
+    /* Visual Banner Card */
+    .hero-visual {
+      position: relative;
+      display: flex;
+      justify-content: center;
+    }
+
+    .hero-card-stack {
+      position: relative;
+      width: 100%;
+      max-width: 440px;
+      height: 420px;
+    }
+
+    .hero-main-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 28px;
+      box-shadow: 0 25px 50px -12px rgba(15, 23, 42, 0.25);
+    }
+
+    .hero-floating-badge {
+      position: absolute;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      padding: 1rem 1.25rem;
+      border-radius: var(--border-radius-md);
+      box-shadow: var(--shadow-md);
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    .floating-1 {
+      top: 20px;
+      left: -20px;
+    }
+
+    .floating-2 {
+      bottom: 30px;
+      right: -20px;
+      animation-delay: 2s;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    /* ==========================================================================
+       4. SECCIÓN CATÁLOGO
+       ========================================================================== */
+    .catalog-section {
+      padding: 4rem 0;
+    }
+
+    .section-title-wrap {
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+
+    .section-title-wrap h2 {
+      font-size: 2.2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .section-title-wrap p {
+      color: var(--panda-gray-medium);
+      font-size: 1.05rem;
+    }
+
+    /* Filter Controls */
+    .catalog-filters {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .category-pills {
+      display: flex;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+    }
+
+    .filter-pill {
+      padding: 0.55rem 1.25rem;
+      border-radius: var(--border-radius-pill);
+      background-color: var(--panda-white);
+      border: 1px solid var(--border-color);
+      font-weight: 500;
+      font-size: 0.9rem;
+      color: var(--panda-gray-dark);
+    }
+
+    .filter-pill.active, .filter-pill:hover {
+      background-color: var(--primary-green);
+      color: var(--panda-white);
+      border-color: var(--primary-green);
+      box-shadow: 0 4px 12px var(--primary-green-glow);
+    }
+
+    .catalog-sort {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    .catalog-sort select {
+      padding: 0.5rem 1rem;
+      border-radius: var(--border-radius-pill);
+      border: 1px solid var(--border-color);
+      background-color: var(--panda-white);
+      cursor: pointer;
+    }
+
+    /* Product Grid */
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+      gap: 1.75rem;
+    }
+
+    .product-card {
+      background-color: var(--panda-white);
+      border-radius: var(--border-radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border-color);
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    .product-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(112, 192, 40, 0.4);
+    }
+
+    .product-thumb {
+      position: relative;
+      height: 230px;
+      overflow: hidden;
+      background-color: #F1F5F9;
+    }
+
+    .product-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .product-card:hover .product-thumb img {
+      transform: scale(1.06);
+    }
+
+    .product-tag {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      z-index: 2;
+    }
+
+    .product-quick-view {
+      position: absolute;
+      bottom: 12px;
+      right: 12px;
+      background-color: rgba(255, 255, 255, 0.9);
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--panda-black);
+      box-shadow: var(--shadow-sm);
+      opacity: 0;
+      transform: translateY(10px);
+      transition: var(--transition);
+    }
+
+    .product-card:hover .product-quick-view {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .product-info {
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .product-category {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: var(--primary-green-dark);
+      letter-spacing: 0.5px;
+      margin-bottom: 0.3rem;
+    }
+
+    .product-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+      color: var(--panda-black);
+    }
+
+    .product-rating {
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+      font-size: 0.82rem;
+      color: #F59E0B;
+      margin-bottom: 0.8rem;
+    }
+
+    .product-rating span {
+      color: var(--panda-gray-medium);
+    }
+
+    .product-bottom {
+      margin-top: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 0.8rem;
+      border-top: 1px dashed var(--border-color);
+    }
+
+    .product-price {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .price-current {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--panda-black);
+    }
+
+    .price-old {
+      font-size: 0.82rem;
+      text-decoration: line-through;
+      color: var(--panda-gray-light);
+    }
+
+    .add-to-cart-btn {
+      background-color: var(--primary-green-light);
+      color: var(--primary-green-dark);
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition);
+    }
+
+    .add-to-cart-btn:hover {
+      background-color: var(--primary-green);
+      color: var(--panda-white);
+      transform: scale(1.08);
+    }
+
+    /* ==========================================================================
+       5. ARMADOR INTERACTIVO "PACK PANDA"
+       ========================================================================== */
+    .customizer-section {
+      background-color: var(--panda-white);
+      padding: 4.5rem 0;
+      border-top: 1px solid var(--border-color);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .customizer-card {
+      background: linear-gradient(135deg, #FAFEE8 0%, #FFFFFF 100%);
+      border: 2px solid rgba(112, 192, 40, 0.3);
+      border-radius: 24px;
+      padding: 2.5rem;
+      box-shadow: var(--shadow-md);
+    }
+
+    .steps-indicator {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 2.5rem;
+      position: relative;
+    }
+
+    .steps-indicator::before {
+      content: '';
+      position: absolute;
+      top: 20px;
+      left: 10%;
+      right: 10%;
+      height: 3px;
+      background-color: var(--border-color);
+      z-index: 1;
+    }
+
+    .step-item {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .step-number {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background-color: var(--panda-white);
+      border: 2px solid var(--border-color);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      color: var(--panda-gray-medium);
+    }
+
+    .step-item.active .step-number {
+      background-color: var(--primary-green);
+      color: var(--panda-white);
+      border-color: var(--primary-green);
+      box-shadow: 0 0 0 4px var(--primary-green-light);
+    }
+
+    .step-label {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--panda-gray-dark);
+    }
+
+    .customizer-options-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .option-card {
+      background-color: var(--panda-white);
+      border: 2px solid var(--border-color);
+      border-radius: var(--border-radius-md);
+      padding: 1.2rem;
+      text-align: center;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .option-card:hover, .option-card.selected {
+      border-color: var(--primary-green);
+      background-color: var(--primary-green-light);
+      transform: translateY(-3px);
+    }
+
+    .option-card-icon {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .option-card-title {
+      font-weight: 700;
+      font-size: 0.95rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .option-card-price {
+      font-size: 0.88rem;
+      color: var(--primary-green-dark);
+      font-weight: 700;
+    }
+
+    .customizer-summary {
+      background-color: var(--panda-black);
+      color: var(--panda-white);
+      border-radius: var(--border-radius-md);
+      padding: 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    /* ==========================================================================
+       6. CARRITO LATERAL (DRAWER)
+       ========================================================================== */
+    .cart-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(15, 23, 42, 0.6);
+      backdrop-filter: blur(4px);
+      z-index: 1000;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+    }
+
+    .cart-overlay.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .cart-drawer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      width: 100%;
+      max-width: 440px;
+      height: 100%;
+      background-color: var(--panda-white);
+      z-index: 1001;
+      box-shadow: -10px 0 30px rgba(0, 0, 0, 0.15);
+      transform: translateX(100%);
+      transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .cart-drawer.open {
+      transform: translateX(0);
+    }
+
+    .cart-drawer-header {
+      padding: 1.25rem 1.5rem;
+      border-bottom: 1px solid var(--border-color);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background-color: var(--panda-bg-subtle);
+    }
+
+    .cart-drawer-header h3 {
+      font-size: 1.2rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .close-drawer-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--panda-gray-dark);
+    }
+
+    .close-drawer-btn:hover {
+      background-color: #E2E8F0;
+    }
+
+    .cart-items-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .cart-empty-state {
+      text-align: center;
+      padding: 3rem 1rem;
+      color: var(--panda-gray-medium);
+    }
+
+    .cart-empty-state svg {
+      width: 64px;
+      height: 64px;
+      color: var(--panda-gray-light);
+      margin-bottom: 1rem;
+    }
+
+    .cart-item {
+      display: flex;
+      gap: 1rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .cart-item-img {
+      width: 75px;
+      height: 75px;
+      border-radius: var(--border-radius-sm);
+      object-fit: cover;
+    }
+
+    .cart-item-details {
+      flex: 1;
+    }
+
+    .cart-item-title {
+      font-weight: 700;
+      font-size: 0.95rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .cart-item-price {
+      font-weight: 700;
+      color: var(--primary-green-dark);
+      font-size: 0.95rem;
+    }
+
+    .cart-item-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 0.5rem;
+    }
+
+    .qty-controls {
+      display: flex;
+      align-items: center;
+      border: 1px solid var(--border-color);
+      border-radius: var(--border-radius-pill);
+      overflow: hidden;
+    }
+
+    .qty-btn {
+      width: 28px;
+      height: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--panda-bg-subtle);
+      font-weight: 700;
+    }
+
+    .qty-val {
+      padding: 0 0.6rem;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    .remove-item-btn {
+      color: #EF4444;
+      font-size: 0.85rem;
+    }
+
+    .cart-drawer-footer {
+      padding: 1.5rem;
+      border-top: 1px solid var(--border-color);
+      background-color: var(--panda-bg-subtle);
+    }
+
+    .coupon-box {
+      display: flex;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .coupon-box input {
+      flex: 1;
+      padding: 0.5rem 0.8rem;
+      border-radius: var(--border-radius-pill);
+      border: 1px solid var(--border-color);
+    }
+
+    .cart-totals {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      margin-bottom: 1.25rem;
+      font-size: 0.95rem;
+    }
+
+    .total-row {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .total-row.grand-total {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--panda-black);
+      border-top: 1px solid var(--border-color);
+      padding-top: 0.5rem;
+      margin-top: 0.3rem;
+    }
+
+    /* ==========================================================================
+       7. CHECKOUT Y PASARELA DE PAGO
+       ========================================================================== */
+    .checkout-section {
+      display: none;
+      padding: 3rem 0;
+    }
+
+    .checkout-section.active {
+      display: block;
+    }
+
+    .checkout-grid {
+      display: grid;
+      grid-template-columns: 1.6fr 1fr;
+      gap: 2.5rem;
+    }
+
+    .checkout-box {
+      background-color: var(--panda-white);
+      border-radius: var(--border-radius-lg);
+      padding: 2rem;
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 1.5rem;
+    }
+
+    .checkout-box-title {
+      font-size: 1.25rem;
+      margin-bottom: 1.25rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 2px solid var(--primary-green-light);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.2rem;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .form-group.full-width {
+      grid-column: span 2;
+    }
+
+    .form-group label {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--panda-gray-dark);
+    }
+
+    .form-group input, .form-group select, .form-group textarea {
+      padding: 0.7rem 1rem;
+      border-radius: var(--border-radius-md);
+      border: 1px solid var(--border-color);
+      background-color: var(--panda-bg-subtle);
+      transition: var(--transition);
+    }
+
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+      outline: none;
+      border-color: var(--primary-green);
+      background-color: var(--panda-white);
+      box-shadow: 0 0 0 3px rgba(112, 192, 40, 0.15);
+    }
+
+    /* Dynamic Card Payment Preview */
+    .payment-methods-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.75rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .payment-method-card {
+      border: 2px solid var(--border-color);
+      border-radius: var(--border-radius-md);
+      padding: 1rem 0.5rem;
+      text-align: center;
+      cursor: pointer;
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    .payment-method-card.selected {
+      border-color: var(--primary-green);
+      background-color: var(--primary-green-light);
+    }
+
+    .payment-method-card svg {
+      height: 28px;
+    }
+
+    .payment-panel {
+      display: none;
+      background-color: var(--panda-bg-subtle);
+      padding: 1.5rem;
+      border-radius: var(--border-radius-md);
+      border: 1px solid var(--border-color);
+    }
+
+    .payment-panel.active {
+      display: block;
+    }
+
+    /* Yape / Plin QR Mockup */
+    .qr-mockup {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 0.8rem;
+    }
+
+    .qr-box {
+      width: 160px;
+      height: 160px;
+      background-color: var(--panda-white);
+      border: 2px solid var(--primary-green);
+      border-radius: var(--border-radius-md);
+      padding: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* Credit Card Live UI */
+    .credit-card-preview {
+      background: linear-gradient(135deg, #1E293B 0%, #0F172A 100%);
+      color: var(--panda-white);
+      border-radius: 16px;
+      padding: 1.25rem;
+      margin-bottom: 1.25rem;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    .card-preview-number {
+      font-size: 1.2rem;
+      letter-spacing: 2px;
+      margin: 1rem 0;
+      font-family: monospace;
+    }
+
+    .card-preview-footer {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+    }
+
+    /* ==========================================================================
+       8. MODAL DE CONFIRMACIÓN DE PEDIDO
+       ========================================================================== */
+    .modal-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(15, 23, 42, 0.7);
+      backdrop-filter: blur(5px);
+      z-index: 2000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+    }
+
+    .modal-overlay.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .modal-card {
+      background-color: var(--panda-white);
+      border-radius: 24px;
+      max-width: 540px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 2.5rem;
+      text-align: center;
+      position: relative;
+      box-shadow: var(--shadow-lg);
+      transform: scale(0.9);
+      transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .modal-overlay.open .modal-card {
+      transform: scale(1);
+    }
+
+    .success-icon-wrap {
+      width: 80px;
+      height: 80px;
+      background: linear-gradient(135deg, var(--primary-green), #9EF01A);
+      color: var(--panda-white);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1.5rem;
+      box-shadow: 0 10px 25px rgba(112, 192, 40, 0.4);
+    }
+
+    .order-ticket {
+      background-color: var(--panda-bg-subtle);
+      border: 1px dashed var(--border-color);
+      border-radius: var(--border-radius-md);
+      padding: 1.25rem;
+      margin: 1.5rem 0;
+      text-align: left;
+      font-size: 0.9rem;
+    }
+
+    .order-ticket-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 0.4rem;
+    }
+
+    /* ==========================================================================
+       9. MODAL DE AUTENTICACIÓN (LOGIN / REGISTRO)
+       ========================================================================== */
+    .auth-tabs {
+      display: flex;
+      border-bottom: 1px solid var(--border-color);
+      margin-bottom: 1.5rem;
+    }
+
+    .auth-tab {
+      flex: 1;
+      padding: 0.75rem;
+      font-weight: 700;
+      color: var(--panda-gray-medium);
+      border-bottom: 3px solid transparent;
+    }
+
+    .auth-tab.active {
+      color: var(--primary-green-dark);
+      border-color: var(--primary-green);
+    }
+
+    /* ==========================================================================
+       10. FOOTER Y RESPONSIVE
+       ========================================================================== */
+    .site-footer {
+      background-color: var(--panda-black);
+      color: var(--panda-white);
+      padding: 4rem 0 2rem;
+      margin-top: 4rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 3rem;
+      margin-bottom: 3rem;
+    }
+
+    .footer-brand p {
+      color: var(--panda-gray-light);
+      margin-top: 1rem;
+      font-size: 0.92rem;
+    }
+
+    .footer-title {
+      color: var(--accent-yellow);
+      font-size: 1.1rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    .footer-links a {
+      color: var(--panda-gray-light);
+      font-size: 0.9rem;
+      transition: var(--transition);
+    }
+
+    .footer-links a:hover {
+      color: var(--primary-green-light);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding-top: 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: var(--panda-gray-light);
+      font-size: 0.85rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 992px) {
+      .hero-grid { grid-template-columns: 1fr; text-align: center; }
+      .hero-content p { margin: 0 auto 2rem; }
+      .hero-buttons { justify-content: center; }
+      .hero-features { justify-content: center; }
+      .checkout-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 768px) {
+      .nav-menu { display: none; }
+      .header-search { display: none; }
+      .payment-methods-grid { grid-template-columns: 1fr 1fr; }
+      .form-grid { grid-template-columns: 1fr; }
+      .form-group.full-width { grid-column: span 1; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .hero-content h1 { font-size: 2.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="top-bar">
+    <div class="container">
+      🍋 <span>¡ENVÍO GRATIS!</span> por compras mayores a S/ 100 en Lima. Envíos programados y express en 2 horas. 🐼
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      
+      <!-- BRAND LOGO -->
+      <a href="#inicio" class="brand-logo">
+        <div class="brand-logo-icon">
+          <!-- Panda / Lemon Icon SVG -->
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9" fill="#FACC15" stroke="#0F172A"/>
+            <circle cx="9" cy="10" r="1.5" fill="#0F172A"/>
+            <circle cx="15" cy="10" r="1.5" fill="#0F172A"/>
+            <path d="M9.5 15c1 1 4 1 5 0" stroke="#0F172A"/>
+            <path d="M12 2a4 4 0 0 1 4 4" stroke="#70C028" stroke-width="3"/>
+          </svg>
+        </div>
+        Panda <span class="lemon">Limón</span>
+      </a>
+
+      <!-- NAVIGATION MENU -->
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+          <li><a href="#catalogo" class="nav-link">Catálogo</a></li>
+          <li><a href="#personaliza" class="nav-link">Arma tu Pack</a></li>
+          <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+        </ul>
+      </nav>
+
+      <!-- SEARCH BAR -->
+      <div class="header-search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" id="global-search" placeholder="Buscar flores, globos, osos...">
+      </div>
+
+      <!-- HEADER ACTIONS -->
+      <div class="header-actions">
+        <button class="user-btn" id="open-auth-btn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <span id="user-display-name">Ingresar</span>
+        </button>
+
+        <button class="cart-btn" id="open-cart-btn" aria-label="Ver Carrito">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <div class="cart-badge" id="cart-count">0</div>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT CONTAINER -->
+  <main id="main-content">
+
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge badge-lemon" style="margin-bottom: 1rem;">
+            🍋 La Tienda Virtual de Regalos Más Inolvidable
+          </div>
+          <h1>Saca una <span class="highlight">sonrisa fresca</span> con los mejores regalos</h1>
+          <p>Encuentra arreglos florales de alta calidad, globos personalizados con helio, peluches gigantes y packs sorpresa con envío rápido y seguro.</p>
+          
+          <div class="hero-buttons">
+            <a href="#catalogo" class="btn btn-primary">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              Explorar Catálogo
+            </a>
+            <a href="#personaliza" class="btn btn-secondary">
+              ✨ Arma tu Pack Regalo
+            </a>
+          </div>
+
+          <div class="hero-features">
+            <div class="hero-feature-item">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Envíos Express 2 Horas
+            </div>
+            <div class="hero-feature-item">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Foto Real Antes del Envío
+            </div>
+            <div class="hero-feature-item">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Tarjeta Dedicatoria Gratis
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card-stack">
+            <img src="https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=800&q=80" alt="Arreglo de Regalos Panda Limón" class="hero-main-img">
+            
+            <div class="hero-floating-badge floating-1">
+              <span style="font-size: 1.8rem;">🌹</span>
+              <div>
+                <strong style="display:block; font-size: 0.9rem;">Flores Frescas</strong>
+                <span style="font-size:0.75rem; color: var(--panda-gray-medium);">100% Garantizadas</span>
+              </div>
+            </div>
+
+            <div class="hero-floating-badge floating-2">
+              <span style="font-size: 1.8rem;">🎈</span>
+              <div>
+                <strong style="display:block; font-size: 0.9rem;">Globos Gigantes</strong>
+                <span style="font-size:0.75rem; color: var(--panda-gray-medium);">Personalizados con Helio</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATALOG SECTION -->
+    <section class="catalog-section" id="catalogo">
+      <div class="container">
+        
+        <div class="section-title-wrap">
+          <h2>Catálogo de Regalos & Sonrisas</h2>
+          <p>Navega entre nuestras categorías cuidadosamente preparadas para cualquier ocasión especial</p>
+        </div>
+
+        <!-- FILTERS & SORTING -->
+        <div class="catalog-filters">
+          <div class="category-pills">
+            <button class="filter-pill active" data-category="all">Todos los Regalos</button>
+            <button class="filter-pill" data-category="flores">Flores & Ramos 🌹</button>
+            <button class="filter-pill" data-category="globos">Globos Sorpresa 🎈</button>
+            <button class="filter-pill" data-category="cajas">Box & Cajas 🎁</button>
+            <button class="filter-pill" data-category="peluches">Peluches & Arreglos 🧸</button>
+            <button class="filter-pill" data-category="combos">Combos Especiales ✨</button>
+          </div>
+
+          <div class="catalog-sort">
+            <label for="sort-select">Ordenar por:</label>
+            <select id="sort-select">
+              <option value="recommended">Recomendados</option>
+              <option value="price-low">Precio: Menor a Mayor</option>
+              <option value="price-high">Precio: Mayor a Menor</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- PRODUCTS GRID -->
+        <div class="products-grid" id="products-container">
+          <!-- Dinámicamente poblado por JS -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CUSTOMIZER SECTION (ARMA TU PACK) -->
+    <section class="customizer-section" id="personaliza">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="badge badge-yellow">¡Experiencia Interactiva!</span>
+          <h2 style="margin-top:0.4rem;">Arma tu Pack "Panda Limón" Personalizado</h2>
+          <p>Crea una combinación única en 4 sencillos pasos. Ideal para sorprender a quien más quieres.</p>
+        </div>
+
+        <div class="customizer-card">
+          <!-- STEPS PROGRESS -->
+          <div class="steps-indicator">
+            <div class="step-item active" id="step-ind-1">
+              <div class="step-number">1</div>
+              <span class="step-label">Base / Empaque</span>
+            </div>
+            <div class="step-item" id="step-ind-2">
+              <div class="step-number">2</div>
+              <span class="step-label">Regalo Principal</span>
+            </div>
+            <div class="step-item" id="step-ind-3">
+              <div class="step-number">3</div>
+              <span class="step-label">Complemento</span>
+            </div>
+            <div class="step-item" id="step-ind-4">
+              <div class="step-number">4</div>
+              <span class="step-label">Tarjeta Mensaje</span>
+            </div>
+          </div>
+
+          <!-- STEP 1 CONTENT -->
+          <div class="customizer-step-panel" id="custom-step-1">
+            <h4 style="margin-bottom: 1rem; text-align: center;">Paso 1: Elige el Empaque Base</h4>
+            <div class="customizer-options-grid">
+              <div class="option-card selected" onclick="selectCustomOption(1, 'Caja de Madera Rústica', 20, '📦')">
+                <div class="option-card-icon">📦</div>
+                <div class="option-card-title">Caja de Madera Rústica</div>
+                <div class="option-card-price">+ S/ 20.00</div>
+              </div>
+              <div class="option-card" onclick="selectCustomOption(1, 'Canasta Vintage Limón', 25, '🧺')">
+                <div class="option-card-icon">🧺</div>
+                <div class="option-card-title">Canasta Vintage Limón</div>
+                <div class="option-card-price">+ S/ 25.00</div>
+              </div>
+              <div class="option-card" onclick="selectCustomOption(1, 'Box Redonda Elegante', 30, '🎀')">
+                <div class="option-card-icon">🎀</div>
+                <div class="option-card-title">Box Redonda Elegante</div>
+                <div class="option-card-price">+ S/ 30.00</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- STEP 2 CONTENT -->
+          <div class="customizer-step-panel" id="custom-step-2" style="display:none;">
+            <h4 style="margin-bottom: 1rem; text-align: center;">Paso 2: Elige el Detalle Principal</h4>
+            <div class="customizer-options-grid">
+              <div class="option-card selected" onclick="selectCustomOption(2, 'Ramo 12 Rosas Frescas', 55, '🌹')">
+                <div class="option-card-icon">🌹</div>
+                <div class="option-card-title">Ramo 12 Rosas Frescas</div>
+                <div class="option-card-price">+ S/ 55.00</div>
+              </div>
+              <div class="option-card" onclick="selectCustomOption(2, 'Oso Panda Mediano Abrazable', 45, '🧸')">
+                <div class="option-card-icon">🧸</div>
+                <div class="option-card-title">Oso Panda Abrazable</div>
+                <div class="option-card-price">+ S/ 45.00</div>
+              </div>
+              <div class="option-card" onclick="selectCustomOption(2, 'Caja Ferrero Rocher x16', 40, '🍫')">
+                <div class="option-card-icon">🍫</div>
+                <div class="option-card-title">Chocolates Ferrero x16</div>
+                <div class="option-card-price">+ S/ 40.00</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- STEP 3 CONTENT -->
+          <div class="customizer-step-panel" id="custom-step-3" style="display:none;">
+            <h4 style="margin-bottom: 1rem; text-align: center;">Paso 3: Añade un Globo o Complemento Extra</h4>
+            <div class="customizer-options-grid">
+              <div class="option-card selected" onclick="selectCustomOption(3, 'Globo Helio Feliz Cumpleaños', 20, '🎈')">
+                <div class="option-card-icon">🎈</div>
+                <div class="option-card-title">Globo Feliz Cumpleaños</div>
+                <div class="option-card-price">+ S/ 20.00</div>
+              </div>
+              <div class="option-card" onclick="selectCustomOption(3, 'Globo Corazón Te Amo', 20, '❤️')">
+                <div class="option-card-icon">❤️</div>
+                <div class="option-card-title">Globo Corazón Te Amo</div>
+                <div class="option-card-price">+ S/ 20.00</div>
+              </div>
+              <div class="option-card" onclick="selectCustomOption(3, 'Botella Vino Tinto Reserva', 35, '🍷')">
+                <div class="option-card-icon">🍷</div>
+                <div class="option-card-title">Vino Tinto Reserva</div>
+                <div class="option-card-price">+ S/ 35.00</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- STEP 4 CONTENT -->
+          <div class="customizer-step-panel" id="custom-step-4" style="display:none;">
+            <h4 style="margin-bottom: 1rem; text-align: center;">Paso 4: Escribe tu Tarjeta Dedicatoria Gratis</h4>
+            <div class="form-group full-width" style="max-width: 600px; margin: 0 auto 1.5rem;">
+              <label for="custom-card-text">Mensaje Especial para la Tarjeta:</label>
+              <textarea id="custom-card-text" rows="3" placeholder="Ej: ¡Feliz cumpleaños mi vida! Que este día esté lleno de sonrisas y momentos lindos. Con todo mi amor..."></textarea>
+            </div>
+          </div>
+
+          <!-- CUSTOMIZER SUMMARY -->
+          <div class="customizer-summary">
+            <div>
+              <span style="font-size:0.85rem; color:var(--accent-yellow);">Tu Pack Personalizado:</span>
+              <div id="custom-pack-desc" style="font-weight:700; font-size:1.05rem;">Caja Madera + Rosas + Globo Cumpleaños</div>
+            </div>
+            
+            <div style="display:flex; align-items:center; gap: 1.5rem;">
+              <div>
+                <span style="font-size:0.8rem; color:var(--panda-gray-light); display:block;">Total Calculado:</span>
+                <span id="custom-pack-price" style="font-size: 1.6rem; font-weight: 800; color: var(--accent-yellow);">S/ 95.00</span>
+              </div>
+
+              <div style="display:flex; gap:0.5rem;">
+                <button class="btn btn-outline" id="prev-step-btn" style="display:none; color:white; border-color:white;" onclick="changeCustomStep(-1)">Anterior</button>
+                <button class="btn btn-primary" id="next-step-btn" onclick="changeCustomStep(1)">Siguiente paso →</button>
+                <button class="btn btn-secondary" id="add-custom-pack-btn" style="display:none;" onclick="addCustomPackToCart()">🛒 Agregar Pack al Carrito</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CHECKOUT SECTION (VISTA DE PAGO / FORMULARIO) -->
+    <section class="checkout-section" id="checkout-view">
+      <div class="container">
+        <div class="section-title-wrap" style="text-align:left; margin-bottom: 2rem;">
+          <button class="btn btn-outline btn-sm" onclick="showSection('inicio')" style="margin-bottom:1rem;">← Seguir Comprando</button>
+          <h2>Finalizar Compra / Reserva</h2>
+          <p>Completa los datos de entrega y selecciona tu método de pago preferido</p>
+        </div>
+
+        <div class="checkout-grid">
+          
+          <!-- LEFT COLUMN: FORMS -->
+          <div>
+            
+            <!-- STEP A: TIPO DE PEDIDO -->
+            <div class="checkout-box">
+              <h3 class="checkout-box-title">
+                <span>1</span> Tipo de Pedido
+              </h3>
+              <div style="display:flex; gap:1rem;">
+                <label style="flex:1; padding:1rem; border:2px solid var(--primary-green); border-radius:12px; cursor:pointer; background:var(--primary-green-light); display:flex; align-items:center; gap:0.6rem; font-weight:700;">
+                  <input type="radio" name="order-type" value="direct" checked onclick="toggleOrderType('direct')">
+                  ⚡ Comprar para Hoy (Envío Inmediato/Express)
+                </label>
+                <label style="flex:1; padding:1rem; border:2px solid var(--border-color); border-radius:12px; cursor:pointer; display:flex; align-items:center; gap:0.6rem; font-weight:700;">
+                  <input type="radio" name="order-type" value="reserve" onclick="toggleOrderType('reserve')">
+                  📅 Reservar para Fecha Futura
+                </label>
+              </div>
+            </div>
+
+            <!-- STEP B: DATOS DE ENVÍO Y DESTINATARIO -->
+            <div class="checkout-box">
+              <h3 class="checkout-box-title">
+                <span>2</span> Datos de Envío & Destinatario
+              </h3>
+              
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="buyer-name">Tu Nombre Completo (Comprador) *</label>
+                  <input type="text" id="buyer-name" placeholder="Ej: Maria Torres" required>
+                </div>
+                <div class="form-group">
+                  <label for="buyer-phone">Tu Teléfono / WhatsApp *</label>
+                  <input type="tel" id="buyer-phone" placeholder="Ej: 987 654 321" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="recipient-name">Nombre de quien recibe (Destinatario) *</label>
+                  <input type="text" id="recipient-name" placeholder="Ej: Juan Pérez" required>
+                </div>
+                <div class="form-group">
+                  <label for="recipient-district">Distrito de Entrega *</label>
+                  <select id="recipient-district" onchange="updateShippingCost()" required>
+                    <option value="10">Miraflores - S/ 10.00</option>
+                    <option value="10">San Isidro - S/ 10.00</option>
+                    <option value="12">Santiago de Surco - S/ 12.00</option>
+                    <option value="12">San Borja - S/ 12.00</option>
+                    <option value="15">La Molina - S/ 15.00</option>
+                    <option value="15">Jesús María / Lince - S/ 15.00</option>
+                    <option value="18">Otros Distritos de Lima - S/ 18.00</option>
+                  </select>
+                </div>
+
+                <div class="form-group full-width">
+                  <label for="recipient-address">Dirección Exacta de Entrega *</label>
+                  <input type="text" id="recipient-address" placeholder="Ej: Av. Larco 456, Dpto 302 (Ref: Frente al parque)" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="delivery-date">Fecha de Entrega *</label>
+                  <input type="date" id="delivery-date" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="delivery-time">Turno / Horario Preferido *</label>
+                  <select id="delivery-time" required>
+                    <option value="Turno Mañana (9:00 am - 1:00 pm)">Turno Mañana (9:00 am - 1:00 pm)</option>
+                    <option value="Turno Tarde (2:00 pm - 7:00 pm)">Turno Tarde (2:00 pm - 7:00 pm)</option>
+                    <option value="Express 2 horas (Adicional)">Express (Llega en máximo 2 horas)</option>
+                  </select>
+                </div>
+
+                <div class="form-group full-width">
+                  <label for="card-message">Tarjeta Dedicatoria (Gratis) ✍️</label>
+                  <div style="display:flex; gap:0.5rem; margin-bottom:0.4rem;">
+                    <select id="template-message-select" onchange="applyMessageTemplate()" style="font-size:0.8rem; padding:0.4rem;">
+                      <option value="">-- Cargar frase rápida sugerida --</option>
+                      <option value="¡Feliz Cumpleaños! Que este día esté lleno de magia, sonrisas y momentos inolvidables. Te quiero muchísimo.">🎂 Feliz Cumpleaños</option>
+                      <option value="Cada día a tu lado es mi regalo favorito. Gracias por existir y hacerme tan feliz. Te amo.">❤️ Aniversario / Amor</option>
+                      <option value="¡Muchísimas felicidades por este gran logro! Estoy super orgulloso/a de ti.">🎓 Graduación / Logro</option>
+                      <option value="Un detallito especial para recordarte lo mucho que vales y sonreír hoy. ¡Un abrazo enorme!">🌟 Solo porque sí</option>
+                    </select>
+                  </div>
+                  <textarea id="card-message" rows="3" placeholder="Escribe el mensaje que irá impreso en la linda tarjeta dedicatoria..."></textarea>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- STEP C: MÉTODOS DE PAGO (PASARELA) -->
+            <div class="checkout-box">
+              <h3 class="checkout-box-title">
+                <span>3</span> Método de Pago
+              </h3>
+
+              <div class="payment-methods-grid">
+                <div class="payment-method-card selected" onclick="selectPaymentMethod('yape')">
+                  <span style="font-size: 1.4rem;">📱</span>
+                  <strong style="font-size: 0.85rem;">Yape / Plin</strong>
+                </div>
+                <div class="payment-method-card" onclick="selectPaymentMethod('card')">
+                  <span style="font-size: 1.4rem;">💳</span>
+                  <strong style="font-size: 0.85rem;">Tarjeta Débito/Crédito</strong>
+                </div>
+                <div class="payment-method-card" onclick="selectPaymentMethod('cash')">
+                  <span style="font-size: 1.4rem;">💵</span>
+                  <strong style="font-size: 0.85rem;">Efectivo Contraentrega</strong>
+                </div>
+                <div class="payment-method-card" onclick="selectPaymentMethod('transfer')">
+                  <span style="font-size: 1.4rem;">🏦</span>
+                  <strong style="font-size: 0.85rem;">Transferencia BCP/BBVA</strong>
+                </div>
+              </div>
+
+              <!-- PANEL YAPE / PLIN -->
+              <div class="payment-panel active" id="pay-panel-yape">
+                <div class="qr-mockup">
+                  <p style="font-size:0.9rem; font-weight:600;">Escanea el código QR o Yapea al número oficial:</p>
+                  
+                  <div class="qr-box">
+                    <!-- SVG Mock QR Code -->
+                    <svg width="140" height="140" viewBox="0 0 100 100" fill="none">
+                      <rect width="100" height="100" fill="#FFFFFF"/>
+                      <path d="M0 0h30v30H0zM70 0h30v30H70zM0 70h30v30H0z" fill="#0F172A"/>
+                      <path d="M5 5h20v20H5zM75 5h20v20H75zM5 75h20v20H5z" fill="#FFFFFF"/>
+                      <path d="M10 10h10v10H10zM80 10h10v10H80zM10 80h10v10H10z" fill="#70C028"/>
+                      <rect x="35" y="35" width="30" height="30" fill="#0F172A"/>
+                      <rect x="40" y="40" width="20" height="20" fill="#FACC15"/>
+                    </svg>
+                  </div>
+
+                  <div>
+                    <strong style="font-size:1.2rem; color:var(--primary-green-dark); display:block;">987 654 321</strong>
+                    <span style="font-size:0.85rem; color:var(--panda-gray-medium);">Titular: Panda Limón Regalos S.A.C.</span>
+                  </div>
+
+                  <div class="form-group" style="width:100%; max-width:320px; text-align:left; margin-top:0.5rem;">
+                    <label for="yape-op-num">Número de Operación / Nro Yape:</label>
+                    <input type="text" id="yape-op-num" placeholder="Ej: 849201">
+                  </div>
+                </div>
+              </div>
+
+              <!-- PANEL TARJETA -->
+              <div class="payment-panel" id="pay-panel-card">
+                <div class="credit-card-preview">
+                  <div style="display:flex; justify-content:space-between; align-items:center;">
+                    <span style="font-weight:700; font-size:0.9rem;">PANDA CARD</span>
+                    <span style="font-size:1.2rem;">💳</span>
+                  </div>
+                  <div class="card-preview-number" id="preview-card-num">•••• •••• •••• ••••</div>
+                  <div class="card-preview-footer">
+                    <div>
+                      <span style="font-size:0.65rem; opacity:0.7; display:block;">TITULAR</span>
+                      <span id="preview-card-holder">NOMBRE TITULAR</span>
+                    </div>
+                    <div>
+                      <span style="font-size:0.65rem; opacity:0.7; display:block;">EXPIRA</span>
+                      <span id="preview-card-exp">MM/AA</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="form-grid">
+                  <div class="form-group full-width">
+                    <label for="card-num">Número de Tarjeta</label>
+                    <input type="text" id="card-num" placeholder="1234 5678 9101 1121" maxlength="19" oninput="updateCardPreview()">
+                  </div>
+                  <div class="form-group">
+                    <label for="card-holder">Nombre en la Tarjeta</label>
+                    <input type="text" id="card-holder" placeholder="Ej: MARIA TORRES" oninput="updateCardPreview()">
+                  </div>
+                  <div class="form-group" style="display:flex; gap:0.5rem;">
+                    <div style="flex:1;">
+                      <label for="card-exp">Vencimiento</label>
+                      <input type="text" id="card-exp" placeholder="MM/AA" maxlength="5" oninput="updateCardPreview()">
+                    </div>
+                    <div style="flex:1;">
+                      <label for="card-cvc">CVC / CVV</label>
+                      <input type="text" id="card-cvc" placeholder="123" maxlength="4">
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- PANEL EFECTIVO -->
+              <div class="payment-panel" id="pay-panel-cash">
+                <p style="margin-bottom:1rem; font-size:0.9rem;">Pagas directamente al repartidor al recibir tu pedido en puerta.</p>
+                <div class="form-group">
+                  <label for="cash-amount">¿Con cuánto dinero vas a pagar? (para llevar tu vuelto exacto):</label>
+                  <select id="cash-amount">
+                    <option value="exact">Monto exacto (Sin vuelto)</option>
+                    <option value="100">Billete de S/ 100.00</option>
+                    <option value="200">Billete de S/ 200.00</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- PANEL TRANSFERENCIA -->
+              <div class="payment-panel" id="pay-panel-transfer">
+                <div style="font-size:0.9rem; line-height:1.6;">
+                  <p><strong>Cuentas Bancarias Directas:</strong></p>
+                  <p>🔹 <strong>BCP Soles:</strong> 193-98401284-0-12 (CCI: 0021930098401284012)</p>
+                  <p>🔹 <strong>BBVA Soles:</strong> 0011-0182-0200849201</p>
+                  <p style="margin-top:0.5rem; color:var(--panda-gray-medium);">Envía la constancia por WhatsApp tras completar el pedido.</p>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- RIGHT COLUMN: ORDER SUMMARY SIDEBAR -->
+          <div>
+            <div class="checkout-box" style="position:sticky; top:90px;">
+              <h3 class="checkout-box-title">Resumen de Tu Pedido</h3>
+
+              <div id="checkout-items-list" style="display:flex; flex-direction:column; gap:0.8rem; margin-bottom:1.25rem;">
+                <!-- Dinámico por JS -->
+              </div>
+
+              <div class="cart-totals">
+                <div class="total-row">
+                  <span>Subtotal Productos:</span>
+                  <span id="checkout-subtotal">S/ 0.00</span>
+                </div>
+                <div class="total-row">
+                  <span>Costo de Envío:</span>
+                  <span id="checkout-shipping">S/ 10.00</span>
+                </div>
+                <div class="total-row" id="checkout-discount-row" style="display:none; color:var(--primary-green-dark);">
+                  <span>Descuento Cupón (10%):</span>
+                  <span id="checkout-discount">- S/ 0.00</span>
+                </div>
+                <div class="total-row grand-total">
+                  <span>TOTAL A PAGAR:</span>
+                  <span id="checkout-grand-total">S/ 0.00</span>
+                </div>
+              </div>
+
+              <button class="btn btn-primary btn-block" style="padding:1rem; font-size:1.1rem; margin-top:1rem;" onclick="processFinalOrder()">
+                ✨ Confirmar Pedido Ahora
+              </button>
+
+              <div style="text-align:center; margin-top:1rem; font-size:0.8rem; color:var(--panda-gray-medium);">
+                🔒 Garantía de Entrega 100% Segura y A Tiempo
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- CART DRAWER OVERLAY -->
+  <div class="cart-overlay" id="cart-overlay" onclick="closeCartDrawer()"></div>
+
+  <!-- CART DRAWER -->
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="cart-drawer-header">
+      <h3>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        Tu Carrito de Regalos
+      </h3>
+      <button class="close-drawer-btn" onclick="closeCartDrawer()">✕</button>
+    </div>
+
+    <div class="cart-items-body" id="cart-drawer-items">
+      <!-- Dinámico JS -->
+    </div>
+
+    <div class="cart-drawer-footer">
+      <div class="coupon-box">
+        <input type="text" id="coupon-code-input" placeholder="Cupón (Prueba: PANDA10)">
+        <button class="btn btn-outline btn-sm" onclick="applyCoupon()">Aplicar</button>
+      </div>
+
+      <div class="cart-totals">
+        <div class="total-row">
+          <span>Subtotal:</span>
+          <span id="cart-drawer-subtotal">S/ 0.00</span>
+        </div>
+        <div class="total-row grand-total">
+          <span>Total Estimado:</span>
+          <span id="cart-drawer-total">S/ 0.00</span>
+        </div>
+      </div>
+
+      <button class="btn btn-primary btn-block" onclick="goToCheckout()">
+        Ir a Pagar / Reservar →
+      </button>
+    </div>
+  </aside>
+
+  <!-- MODAL CONFIRMACIÓN DE PEDIDO -->
+  <div class="modal-overlay" id="success-modal">
+    <div class="modal-card">
+      <div class="success-icon-wrap">
+        <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+      </div>
+
+      <h2>¡Pedido Confirmado con Éxito! 🎉</h2>
+      <p style="color:var(--panda-gray-dark); margin-top:0.4rem;">Gracias por confiar en Panda Limón. Tu regalo está en manos de nuestro equipo de magia.</p>
+
+      <div class="order-ticket">
+        <div class="order-ticket-row">
+          <strong>Código de Pedido:</strong>
+          <span id="ticket-order-id" style="font-weight:700; color:var(--primary-green-dark);">#PL-84920</span>
+        </div>
+        <div class="order-ticket-row">
+          <strong>Destinatario:</strong>
+          <span id="ticket-recipient">Juan Pérez</span>
+        </div>
+        <div class="order-ticket-row">
+          <strong>Fecha de Entrega:</strong>
+          <span id="ticket-date">Hoy (En desarrollo)</span>
+        </div>
+        <div class="order-ticket-row">
+          <strong>Método de Pago:</strong>
+          <span id="ticket-payment">Yape</span>
+        </div>
+        <div class="order-ticket-row" style="font-weight:700; font-size:1.05rem; border-top:1px dashed #CBD5E1; padding-top:0.5rem; margin-top:0.5rem;">
+          <span>Monto Total:</span>
+          <span id="ticket-total" style="color:var(--panda-black);">S/ 99.00</span>
+        </div>
+      </div>
+
+      <div style="display:flex; flex-direction:column; gap:0.75rem;">
+        <a id="whatsapp-send-link" href="#" target="_blank" class="btn btn-primary btn-block" style="background-color:#25D366; box-shadow:none;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984 0 1.764.459 3.486 1.333 5.004L2 22l5.144-1.348c1.464.798 3.111 1.218 4.864 1.219h.004c5.505 0 9.988-4.479 9.989-9.985 0-2.668-1.038-5.177-2.925-7.064A9.919 9.919 0 0 0 12.012 2z"/></svg>
+          Enviar Confirmación a WhatsApp
+        </a>
+
+        <button class="btn btn-outline btn-block" onclick="closeSuccessModal()">
+          Volver a la Tienda
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- MODAL AUTENTICACIÓN (LOGIN / REGISTRO) -->
+  <div class="modal-overlay" id="auth-modal">
+    <div class="modal-card" style="max-width:420px;">
+      
+      <div class="auth-tabs">
+        <button class="auth-tab active" id="tab-login-btn" onclick="switchAuthTab('login')">Iniciar Sesión</button>
+        <button class="auth-tab" id="tab-register-btn" onclick="switchAuthTab('register')">Registrarse</button>
+      </div>
+
+      <!-- FORM LOGIN -->
+      <form id="login-form" onsubmit="handleAuthSubmit(event, 'login')">
+        <div class="form-group" style="margin-bottom:1rem; text-align:left;">
+          <label>Correo Electrónico</label>
+          <input type="email" id="login-email" placeholder="tu@email.com" required>
+        </div>
+        <div class="form-group" style="margin-bottom:1.5rem; text-align:left;">
+          <label>Contraseña</label>
+          <input type="password" id="login-password" placeholder="••••••••" required>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Ingresar a mi Cuenta</button>
+      </form>
+
+      <!-- FORM REGISTER -->
+      <form id="register-form" onsubmit="handleAuthSubmit(event, 'register')" style="display:none;">
+        <div class="form-group" style="margin-bottom:1rem; text-align:left;">
+          <label>Nombre Completo</label>
+          <input type="text" id="reg-name" placeholder="Ej: Camila Silva" required>
+        </div>
+        <div class="form-group" style="margin-bottom:1rem; text-align:left;">
+          <label>Correo Electrónico</label>
+          <input type="email" id="reg-email" placeholder="tu@email.com" required>
+        </div>
+        <div class="form-group" style="margin-bottom:1.5rem; text-align:left;">
+          <label>Crear Contraseña</label>
+          <input type="password" id="reg-password" placeholder="••••••••" required>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Crear Cuenta Panda</button>
+      </form>
+
+      <button class="btn btn-outline btn-sm" style="margin-top:1.5rem;" onclick="closeAuthModal()">Cerrar Ventana</button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" id="nosotros">
+    <div class="container">
+      <div class="footer-grid">
+        
+        <div class="footer-brand">
+          <div class="brand-logo" style="color:white;">
+            <div class="brand-logo-icon">🍋</div>
+            Panda <span class="lemon">Limón</span>
+          </div>
+          <p>Hacemos que enviar un detalle sea una experiencia fresca, confiable y llena de felicidad. Diseñado para jóvenes y adultos que valoran regalar momentos inolvidables.</p>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Categorías</h4>
+          <ul class="footer-links">
+            <li><a href="#catalogo" onclick="filterCategory('flores')">Flores & Ramos Frescos</a></li>
+            <li><a href="#catalogo" onclick="filterCategory('globos')">Globos Personalizados</a></li>
+            <li><a href="#catalogo" onclick="filterCategory('cajas')">Cajas & Boxes Regalo</a></li>
+            <li><a href="#catalogo" onclick="filterCategory('peluches')">Peluches & Arreglos</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Atención al Cliente</h4>
+          <ul class="footer-links">
+            <li><a href="#">Preguntas Frecuentes</a></li>
+            <li><a href="#">Zonas de Cobertura en Lima</a></li>
+            <li><a href="#">Garantía de Frescura</a></li>
+            <li><a href="#">Términos y Condiciones</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Contacto Rápido</h4>
+          <ul class="footer-links">
+            <li>📲 WhatsApp: +51 987 654 321</li>
+            <li>✉️ hola@pandalimon.com</li>
+            <li>📍 Av. Javier Prado Este 2040, San Borja</li>
+            <li>⏰ Atendemos: Lun a Dom 8am - 9pm</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Panda Limón - Todos los derechos reservados. Hecho con ❤️ para regalar sonrisas.</span>
+        <span>Aceptamos Yape, Plin, Visa, MasterCard y Efectivo.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+     11. LÓGICA JAVASCRIPT VANILLA EN ÚNICO ARCHIVO
+     ========================================================================== -->
+  <script>
+    /* ==========================================================================
+       DATOS DE PRODUCTOS DE EJEMPLO EN ALTA CALIDAD
+       ========================================================================== */
+    const PRODUCTS = [
+      {
+        id: 'prod-1',
+        title: 'Ramo Sol y Primavera (Rosas & Girasoles)',
+        category: 'flores',
+        price: 89.00,
+        oldPrice: 110.00,
+        tag: 'Más Vendido 🌟',
+        rating: 4.9,
+        reviews: 38,
+        image: 'https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        id: 'prod-2',
+        title: 'Box Sorpresa Panda Cumpleaños Feliz',
+        category: 'cajas',
+        price: 129.00,
+        oldPrice: 145.00,
+        tag: 'Favorito 🎁',
+        rating: 5.0,
+        reviews: 52,
+        image: 'https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        id: 'prod-3',
+        title: 'Globo Gigante Helio Personalizado 18"',
+        category: 'globos',
+        price: 45.00,
+        oldPrice: null,
+        tag: 'Personalizado 🎈',
+        rating: 4.8,
+        reviews: 24,
+        image: 'https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        id: 'prod-4',
+        title: 'Mega Peluche Oso Panda & Rosas Rojas',
+        category: 'peluches',
+        price: 159.00,
+        oldPrice: 180.00,
+        tag: 'Edición Limón 🐼',
+        rating: 4.9,
+        reviews: 41,
+        image: 'https://images.unsplash.com/photo-1559454403-b8fb88521f11?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        id: 'prod-5',
+        title: 'Combo Dulce Amor (Vino + Ferrero + Flores)',
+        category: 'combos',
+        price: 149.00,
+        oldPrice: 175.00,
+        tag: '-15% Oferta',
+        rating: 5.0,
+        reviews: 67,
+        image: 'https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        id: 'prod-6',
+        title: 'Orquídea Phalaenopsis en Maceta Limón',
+        category: 'flores',
+        price: 119.00,
+        oldPrice: null,
+        tag: 'Elegante 🌸',
+        rating: 4.7,
+        reviews: 19,
+        image: 'https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        id: 'prod-7',
+        title: 'Box Corazón Ferrero & Globos Metalizados',
+        category: 'cajas',
+        price: 95.00,
+        oldPrice: 110.00,
+        tag: 'Romántico ❤️',
+        rating: 4.9,
+        reviews: 31,
+        image: 'https://images.unsplash.com/photo-1582293041079-7814c2f12063?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        id: 'prod-8',
+        title: 'Bouquet Globos Aniversario Dorado & Plata',
+        category: 'globos',
+        price: 55.00,
+        oldPrice: null,
+        tag: 'Fiesta 🥳',
+        rating: 4.8,
+        reviews: 15,
+        image: 'https://images.unsplash.com/photo-1527529482837-4698179dc6ce?auto=format&fit=crop&w=600&q=80'
+      }
+    ];
+
+    /* ==========================================================================
+       ESTADO GLOBAL DE LA APLICACIÓN
+       ========================================================================== */
+    let state = {
+      cart: [],
+      appliedCoupon: null,
+      shippingCost: 10.00,
+      paymentMethod: 'yape',
+      orderType: 'direct',
+      currentUser: null,
+      activeCategory: 'all',
+      customPack: {
+        base: { name: 'Caja de Madera Rústica', price: 20 },
+        main: { name: 'Ramo 12 Rosas Frescas', price: 55 },
+        addon: { name: 'Globo Helio Feliz Cumpleaños', price: 20 },
+        card: ''
+      },
+      customStep: 1
+    };
+
+    /* ==========================================================================
+       INICIALIZACIÓN Y EVENT LISTENERS
+       ========================================================================== */
+    document.addEventListener('DOMContentLoaded', () => {
+      // Cargar sesión y carrito guardados si existen
+      loadSavedState();
+      
+      // Renderizar catálogo
+      renderProducts();
+
+      // Configurar fecha por defecto para envío (hoy)
+      const dateInput = document.getElementById('delivery-date');
+      if (dateInput) {
+        const today = new Date().toISOString().split('T')[0];
+        dateInput.value = today;
+        dateInput.min = today;
+      }
+
+      // Listener para búsqueda en tiempo real
+      document.getElementById('global-search').addEventListener('input', (e) => {
+        const query = e.target.value.toLowerCase();
+        renderProducts(query);
+      });
+
+      // Listener para ordenamiento
+      document.getElementById('sort-select').addEventListener('change', () => {
+        renderProducts();
+      });
+
+      // Listeners de filtros por categoría
+      document.querySelectorAll('.filter-pill').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          document.querySelectorAll('.filter-pill').forEach(b => b.classList.remove('active'));
+          e.target.classList.add('active');
+          state.activeCategory = e.target.getAttribute('data-category');
+          renderProducts();
+        });
+      });
+
+      // Event listener botón carrito
+      document.getElementById('open-cart-btn').addEventListener('click', openCartDrawer);
+      document.getElementById('open-auth-btn').addEventListener('click', openAuthModal);
+
+      // Actualizar UI del carrito
+      updateCartUI();
+    });
+
+    /* ==========================================================================
+       RENDERIZADO Y FILTRADO DEL CATÁLOGO
+       ========================================================================== */
+    function renderProducts(searchQuery = '') {
+      const container = document.getElementById('products-container');
+      if (!container) return;
+
+      let filtered = PRODUCTS.filter(p => {
+        const matchCategory = state.activeCategory === 'all' || p.category === state.activeCategory;
+        const matchSearch = p.title.toLowerCase().includes(searchQuery);
+        return matchCategory && matchSearch;
+      });
+
+      // Aplicar ordenamiento
+      const sortVal = document.getElementById('sort-select').value;
+      if (sortVal === 'price-low') {
+        filtered.sort((a, b) => a.price - b.price);
+      } else if (sortVal === 'price-high') {
+        filtered.sort((a, b) => b.price - a.price);
+      }
+
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div style="grid-column: 1/-1; text-align:center; padding:3rem 1rem; color:var(--panda-gray-medium);">
+            <div style="font-size:3rem; margin-bottom:0.5rem;">🍋🔍</div>
+            <h3>No encontramos regalos con ese criterio</h3>
+            <p>Intenta buscar otra palabra o cambiar el filtro de categoría.</p>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = filtered.map(p => `
+        <div class="product-card">
+          <div class="product-thumb">
+            ${p.tag ? `<span class="badge badge-lemon product-tag">${p.tag}</span>` : ''}
+            <img src="${p.image}" alt="${p.title}" loading="lazy">
+            <button class="product-quick-view" title="Vista Rápida" onclick="quickAdd('${p.id}')">👁️</button>
+          </div>
+          <div class="product-info">
+            <span class="product-category">${p.category.toUpperCase()}</span>
+            <h3 class="product-title">${p.title}</h3>
+            <div class="product-rating">
+              ★ ${p.rating} <span>(${p.reviews} opiniones)</span>
+            </div>
+            <div class="product-bottom">
+              <div class="product-price">
+                <span class="price-current">S/ ${p.price.toFixed(2)}</span>
+                ${p.oldPrice ? `<span class="price-old">S/ ${p.oldPrice.toFixed(2)}</span>` : ''}
+              </div>
+              <button class="add-to-cart-btn" title="Añadir al carrito" onclick="addToCart('${p.id}')">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    /* ==========================================================================
+       GESTIÓN DEL CARRITO DE COMPRAS
+       ========================================================================== */
+    function addToCart(productId) {
+      const product = PRODUCTS.find(p => p.id === productId);
+      if (!product) return;
+
+      const existingIndex = state.cart.findIndex(item => item.id === productId);
+      if (existingIndex > -1) {
+        state.cart[existingIndex].qty += 1;
+      } else {
+        state.cart.push({
+          id: product.id,
+          title: product.title,
+          price: product.price,
+          image: product.image,
+          qty: 1
+        });
+      }
+
+      saveCartState();
+      updateCartUI();
+      openCartDrawer();
+    }
+
+    function quickAdd(productId) {
+      addToCart(productId);
+    }
+
+    function updateCartQty(productId, delta) {
+      const index = state.cart.findIndex(item => item.id === productId);
+      if (index > -1) {
+        state.cart[index].qty += delta;
+        if (state.cart[index].qty <= 0) {
+          state.cart.splice(index, 1);
+        }
+      }
+      saveCartState();
+      updateCartUI();
+    }
+
+    function removeFromCart(productId) {
+      state.cart = state.cart.filter(item => item.id !== productId);
+      saveCartState();
+      updateCartUI();
+    }
+
+    function updateCartUI() {
+      // 1. Badge count
+      const totalCount = state.cart.reduce((sum, item) => sum + item.qty, 0);
+      document.getElementById('cart-count').innerText = totalCount;
+
+      // 2. Drawer Items
+      const drawerBody = document.getElementById('cart-drawer-items');
+      if (state.cart.length === 0) {
+        drawerBody.innerHTML = `
+          <div class="cart-empty-state">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            <h4>Tu carrito está vacío</h4>
+            <p>¡Explora nuestro catálogo y agrega alegría hoy!</p>
+          </div>
+        `;
+      } else {
+        drawerBody.innerHTML = state.cart.map(item => `
+          <div class="cart-item">
+            <img src="${item.image}" alt="${item.title}" class="cart-item-img">
+            <div class="cart-item-details">
+              <div class="cart-item-title">${item.title}</div>
+              <div class="cart-item-price">S/ ${item.price.toFixed(2)}</div>
+              <div class="cart-item-actions">
+                <div class="qty-controls">
+                  <button class="qty-btn" onclick="updateCartQty('${item.id}', -1)">-</button>
+                  <span class="qty-val">${item.qty}</span>
+                  <button class="qty-btn" onclick="updateCartQty('${item.id}', 1)">+</button>
+                </div>
+                <button class="remove-item-btn" onclick="removeFromCart('${item.id}')">Quitar</button>
+              </div>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      // 3. Totals
+      const subtotal = state.cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+      let total = subtotal;
+      if (state.appliedCoupon === 'PANDA10') {
+        total = subtotal * 0.9;
+      }
+
+      document.getElementById('cart-drawer-subtotal').innerText = `S/ ${subtotal.toFixed(2)}`;
+      document.getElementById('cart-drawer-total').innerText = `S/ ${total.toFixed(2)}`;
+      
+      // Update checkout page summary if visible
+      renderCheckoutSummary();
+    }
+
+    function openCartDrawer() {
+      document.getElementById('cart-overlay').classList.add('open');
+      document.getElementById('cart-drawer').classList.add('open');
+    }
+
+    function closeCartDrawer() {
+      document.getElementById('cart-overlay').classList.remove('open');
+      document.getElementById('cart-drawer').classList.remove('open');
+    }
+
+    function applyCoupon() {
+      const code = document.getElementById('coupon-code-input').value.trim().toUpperCase();
+      if (code === 'PANDA10') {
+        state.appliedCoupon = 'PANDA10';
+        alert('🎉 ¡Cupón PANDA10 aplicado con éxito! Tienes 10% de descuento.');
+      } else {
+        alert('❌ Cupón no válido. Intenta con PANDA10');
+      }
+      updateCartUI();
+    }
+
+    function filterCategory(cat) {
+      state.activeCategory = cat;
+      document.querySelectorAll('.filter-pill').forEach(b => {
+        b.classList.toggle('active', b.getAttribute('data-category') === cat);
+      });
+      renderProducts();
+    }
+
+    /* ==========================================================================
+       ARMADOR DE PACK PERSONALIZADO
+       ========================================================================== */
+    function selectCustomOption(step, name, price, icon) {
+      if (step === 1) state.customPack.base = { name, price, icon };
+      if (step === 2) state.customPack.main = { name, price, icon };
+      if (step === 3) state.customPack.addon = { name, price, icon };
+      
+      updateCustomizerUI();
+    }
+
+    function changeCustomStep(delta) {
+      state.customStep = Math.max(1, Math.min(4, state.customStep + delta));
+      updateCustomizerUI();
+    }
+
+    function updateCustomizerUI() {
+      // Hide all panels
+      for (let i = 1; i <= 4; i++) {
+        document.getElementById(`custom-step-${i}`).style.display = i === state.customStep ? 'block' : 'none';
+        const ind = document.getElementById(`step-ind-${i}`);
+        if (i <= state.customStep) {
+          ind.classList.add('active');
+        } else {
+          ind.classList.remove('active');
+        }
+      }
+
+      // Buttons visibility
+      document.getElementById('prev-step-btn').style.display = state.customStep > 1 ? 'inline-flex' : 'none';
+      document.getElementById('next-step-btn').style.display = state.customStep < 4 ? 'inline-flex' : 'none';
+      document.getElementById('add-custom-pack-btn').style.display = state.customStep === 4 ? 'inline-flex' : 'none';
+
+      // Summary text & price
+      const totalPrice = state.customPack.base.price + state.customPack.main.price + state.customPack.addon.price;
+      document.getElementById('custom-pack-desc').innerText = `${state.customPack.base.name} + ${state.customPack.main.name} + ${state.customPack.addon.name}`;
+      document.getElementById('custom-pack-price').innerText = `S/ ${totalPrice.toFixed(2)}`;
+    }
+
+    function addCustomPackToCart() {
+      const cardMsg = document.getElementById('custom-card-text').value.trim();
+      const totalPrice = state.customPack.base.price + state.customPack.main.price + state.customPack.addon.price;
+      
+      const customItem = {
+        id: 'pack-' + Date.now(),
+        title: `Pack Especial: ${state.customPack.base.name} & ${state.customPack.main.name}`,
+        price: totalPrice,
+        image: 'https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=600&q=80',
+        qty: 1
+      };
+
+      state.cart.push(customItem);
+      saveCartState();
+      updateCartUI();
+      openCartDrawer();
+      alert('✨ ¡Tu Pack Personalizado se añadió al carrito!');
+    }
+
+    /* ==========================================================================
+       PASARELA DE PAGO Y CHECKOUT
+       ========================================================================== */
+    function goToCheckout() {
+      if (state.cart.length === 0) {
+        alert('Tu carrito está vacío. Elige un regalo antes de pagar.');
+        return;
+      }
+      closeCartDrawer();
+      showSection('checkout');
+    }
+
+    function showSection(sectionName) {
+      if (sectionName === 'checkout') {
+        document.getElementById('main-content').querySelectorAll('section').forEach(s => s.style.display = 'none');
+        document.getElementById('checkout-view').classList.add('active');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } else {
+        document.getElementById('checkout-view').classList.remove('active');
+        document.getElementById('main-content').querySelectorAll('section').forEach(s => s.style.display = 'block');
+      }
+    }
+
+    function updateShippingCost() {
+      const select = document.getElementById('recipient-district');
+      state.shippingCost = parseFloat(select.value) || 10.00;
+      renderCheckoutSummary();
+    }
+
+    function renderCheckoutSummary() {
+      const container = document.getElementById('checkout-items-list');
+      if (!container) return;
+
+      container.innerHTML = state.cart.map(item => `
+        <div style="display:flex; justify-content:space-between; font-size:0.9rem;">
+          <span>${item.qty}x ${item.title}</span>
+          <strong style="color:var(--panda-black);">S/ ${(item.price * item.qty).toFixed(2)}</strong>
+        </div>
+      `).join('');
+
+      const subtotal = state.cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+      let discount = 0;
+      if (state.appliedCoupon === 'PANDA10') {
+        discount = subtotal * 0.1;
+        document.getElementById('checkout-discount-row').style.display = 'flex';
+        document.getElementById('checkout-discount').innerText = `- S/ ${discount.toFixed(2)}`;
+      } else {
+        document.getElementById('checkout-discount-row').style.display = 'none';
+      }
+
+      const grandTotal = subtotal - discount + state.shippingCost;
+
+      document.getElementById('checkout-subtotal').innerText = `S/ ${subtotal.toFixed(2)}`;
+      document.getElementById('checkout-shipping').innerText = `S/ ${state.shippingCost.toFixed(2)}`;
+      document.getElementById('checkout-grand-total').innerText = `S/ ${grandTotal.toFixed(2)}`;
+    }
+
+    function selectPaymentMethod(method) {
+      state.paymentMethod = method;
+      document.querySelectorAll('.payment-method-card').forEach(c => c.classList.remove('selected'));
+      event.currentTarget.classList.add('selected');
+
+      document.querySelectorAll('.payment-panel').forEach(p => p.classList.remove('active'));
+      document.getElementById(`pay-panel-${method}`).classList.add('active');
+    }
+
+    function toggleOrderType(type) {
+      state.orderType = type;
+    }
+
+    function applyMessageTemplate() {
+      const select = document.getElementById('template-message-select');
+      if (select.value) {
+        document.getElementById('card-message').value = select.value;
+      }
+    }
+
+    function updateCardPreview() {
+      const num = document.getElementById('card-num').value || '•••• •••• •••• ••••';
+      const holder = document.getElementById('card-holder').value || 'NOMBRE TITULAR';
+      const exp = document.getElementById('card-exp').value || 'MM/AA';
+
+      document.getElementById('preview-card-num').innerText = num;
+      document.getElementById('preview-card-holder').innerText = holder;
+      document.getElementById('preview-card-exp').innerText = exp;
+    }
+
+    function processFinalOrder() {
+      // Validaciones básicas
+      const buyerName = document.getElementById('buyer-name').value.trim();
+      const buyerPhone = document.getElementById('buyer-phone').value.trim();
+      const recipientName = document.getElementById('recipient-name').value.trim();
+      const address = document.getElementById('recipient-address').value.trim();
+      const date = document.getElementById('delivery-date').value;
+
+      if (!buyerName || !buyerPhone || !recipientName || !address) {
+        alert('⚠️ Por favor completa los campos obligatorios de envío (Tu nombre, Teléfono, Destinatario y Dirección).');
+        return;
+      }
+
+      const orderId = 'PL-' + Math.floor(10000 + Math.random() * 90000);
+      const subtotal = state.cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+      const discount = state.appliedCoupon === 'PANDA10' ? subtotal * 0.1 : 0;
+      const total = subtotal - discount + state.shippingCost;
+
+      // Actualizar datos de confirmación
+      document.getElementById('ticket-order-id').innerText = '#' + orderId;
+      document.getElementById('ticket-recipient').innerText = recipientName;
+      document.getElementById('ticket-date').innerText = date;
+      document.getElementById('ticket-payment').innerText = state.paymentMethod.toUpperCase();
+      document.getElementById('ticket-total').innerText = `S/ ${total.toFixed(2)}`;
+
+      // Generar link de WhatsApp
+      const itemsText = state.cart.map(i => `• ${i.qty}x ${i.title} (S/ ${i.price})`).join('%0A');
+      const waMsg = `*NUEVO PEDIDO EN PANDA LIMÓN* 🍋🐼%0A%0A*Pedido:* #${orderId}%0A*Comprador:* ${buyerName} (${buyerPhone})%0A*Destinatario:* ${recipientName}%0A*Dirección:* ${address}%0A*Fecha de Entrega:* ${date}%0A%0A*Productos:*%0A${itemsText}%0A%0A*Total A Pagado:* S/ ${total.toFixed(2)} (${state.paymentMethod.toUpperCase()})`;
+      
+      document.getElementById('whatsapp-send-link').href = `https://wa.me/51987654321?text=${waMsg}`;
+
+      // Abrir modal de éxito y limpiar carrito
+      document.getElementById('success-modal').classList.add('open');
+      state.cart = [];
+      saveCartState();
+      updateCartUI();
+    }
+
+    function closeSuccessModal() {
+      document.getElementById('success-modal').classList.remove('open');
+      showSection('inicio');
+    }
+
+    /* ==========================================================================
+       SISTEMA DE AUTENTICACIÓN (FRONTEND SIMULADO)
+       ========================================================================== */
+    function openAuthModal() {
+      document.getElementById('auth-modal').classList.add('open');
+    }
+
+    function closeAuthModal() {
+      document.getElementById('auth-modal').classList.remove('open');
+    }
+
+    function switchAuthTab(tab) {
+      document.getElementById('tab-login-btn').classList.toggle('active', tab === 'login');
+      document.getElementById('tab-register-btn').classList.toggle('active', tab === 'register');
+      document.getElementById('login-form').style.display = tab === 'login' ? 'block' : 'none';
+      document.getElementById('register-form').style.display = tab === 'register' ? 'block' : 'none';
+    }
+
+    function handleAuthSubmit(e, type) {
+      e.preventDefault();
+      let name = 'Cliente Panda';
+      if (type === 'register') {
+        name = document.getElementById('reg-name').value.trim();
+      } else {
+        const email = document.getElementById('login-email').value;
+        name = email.split('@')[0];
+      }
+
+      state.currentUser = { name };
+      localStorage.setItem('panda_user', JSON.stringify(state.currentUser));
+      document.getElementById('user-display-name').innerText = `Hola, ${name}`;
+      closeAuthModal();
+      alert(`🎉 ¡Bienvenido(a) a Panda Limón, ${name}!`);
+    }
+
+    /* ==========================================================================
+       PERSISTENCIA EN LOCALSTORAGE
+       ========================================================================== */
+    function saveCartState() {
+      localStorage.setItem('panda_cart', JSON.stringify(state.cart));
+    }
+
+    function loadSavedState() {
+      try {
+        const savedCart = localStorage.getItem('panda_cart');
+        if (savedCart) state.cart = JSON.parse(savedCart);
+
+        const savedUser = localStorage.getItem('panda_user');
+        if (savedUser) {
+          state.currentUser = JSON.parse(savedUser);
+          document.getElementById('user-display-name').innerText = `Hola, ${state.currentUser.name}`;
+        }
+      } catch (err) {
+        console.error('Error loading saved state:', err);
+      }
+    }
+  </script>
+</body>
+</html>
